@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+*.o
+*.dylib
+*.so
+*.dSYM/
+# Private notes, never published
+CLAUDE.md
+CLAUDE.local.md
+.claude/
