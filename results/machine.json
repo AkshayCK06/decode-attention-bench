@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-25",
+  "os": "macOS 27.3.1",
+  "python": "3.15.2",
+  "numpy": "2.5.5",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+  "load_average_at_start": 2.39,
+  "cpu": "Apple M4",
+  "performance_cores": 4,
+  "efficiency_cores": 6,
+  "l2_bytes": 16777216,
+  "ram_gb": 16,
+  "simd_peak_gflops_1_core": 127.1,
+  "matmul_gflops": 1595,
+  "bandwidth_gbs": {
+    "1": {
+      "read": 70.3,
+      "copy": 89.0,
+      "triad": 93.9
+    },
+    "2": {
+      "read": 73.1,
+      "copy": 101.9,
+      "triad": 89.7
+    },
+    "4": {
+      "read": 73.1,
+      "copy": 101.5,
+      "triad": 95.7
+    },
+    "8": {
+      "read": 100.0,
+      "copy": 97.1,
+      "triad": 95.4
+    }
+  }
+}

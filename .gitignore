@@ -10,3 +10,4 @@ __pycache__/
 CLAUDE.md
 CLAUDE.local.md
 .claude/
+build/
